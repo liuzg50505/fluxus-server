@@ -1,0 +1,38 @@
+{
+  "name": "@fluxus/server",
+  "version": "1.0.0",
+  "description": "A lightweight Fastify plugin framework for building API services",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "prepublishOnly": "bun run build"
+  },
+  "keywords": [
+    "fastify",
+    "plugin",
+    "framework",
+    "api",
+    "fluxus"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "fastify": "^4.0.0",
+    "mongoose": "^9.6.3",
+    "zod": "^3.0.0"
+  },
+  "dependencies": {
+    "@fluxus/protocol": "file:../fluxus-protocol",
+    "@fastify/multipart": "^8.0.0",
+    "agenda": "^5.0.0",
+    "jsonwebtoken": "^9.0.0",
+    "mongodb": ">=6.0.0 <7",
+    "sharp": "^0.34.5",
+    "typescript": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.0"
+  }
+}
