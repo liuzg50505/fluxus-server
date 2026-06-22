@@ -24,7 +24,7 @@
     "zod": "^3.0.0"
   },
   "dependencies": {
-    "@fluxus/protocol": "github:liuzg50505/fluxus-protocol",
+    "@fluxus/protocol": "github:liuzg50505/fluxus-protocol#v1.0.0",
     "@fastify/multipart": "^8.0.0",
     "agenda": "^5.0.0",
     "jsonwebtoken": "^9.0.0",
